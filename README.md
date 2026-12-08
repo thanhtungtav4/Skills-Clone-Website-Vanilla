@@ -9,6 +9,8 @@ Bộ Agent Skills dùng chung cho **Dot và Muse**: dựng lại website bằng 
 
 ## Dùng chung
 
+**QA chạy cục bộ.** Dot/Muse không thêm, bật hoặc chạy GitHub Actions cho quy trình này.
+
 Nguồn chuẩn là hai thư mục dưới `skills/`. Gắn/copy nguyên từng thư mục vào thư mục skill của môi trường hỗ trợ Agent Skills. Giữ tên thư mục cùng cấp để companion link dùng được. Nếu Dot hay Muse chưa có trình nạp custom skill, chỉ định rõ URL của `SKILL.md` và yêu cầu đọc file cùng references tương ứng khi bắt đầu việc. Repo không tự cài skill vào tài khoản hay cấp quyền browser/GitHub.
 
 Ví dụ giao việc:
@@ -20,7 +22,7 @@ Dot và Muse dùng **cùng slug, branch/PR và QA_REPORT**. Tác nhân sau tiế
 ## Tham khảo để mở rộng
 
 - [seo-audit của marketingskills](https://github.com/coreyhaines31/marketingskills/tree/main/skills/seo-audit): audit site live sâu hơn, có thể dùng riêng.
-- [Lighthouse CI](https://github.com/GoogleChrome/lighthouse-ci): đo hiệu năng lab và theo dõi hồi quy.
+- [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview/): đo hiệu năng lab trên máy làm việc.
 - [axe-core](https://github.com/dequelabs/axe-core): kiểm accessibility tự động, bổ sung test bàn phím thủ công.
 
 Không cần cài các công cụ này để chạy checker Python cục bộ. Xem [các giới hạn và bước kiểm thêm](skills/audit-seo-vanilla/references/checks.md).

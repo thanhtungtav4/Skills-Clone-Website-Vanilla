@@ -22,6 +22,8 @@ Nguồn mặc định của kho là `thanhtungtav4/library-ui`. Dùng cùng spec
 
 ## 3. Audit và nhập kho
 
+Chạy build, QA, smoke, SEO và Lighthouse trên máy làm việc. Không thêm, bật hoặc chạy GitHub Actions, kể cả để kiểm PR. Nếu không chạy được cục bộ, ghi mục chưa kiểm thay vì bật CI.
+
 - Chạy checklist và lệnh trong [hợp đồng nhập kho](references/library-ui.md). Kiểm trực quan, bàn phím và ít nhất một luồng chính end-to-end; xem lỗi console/network và asset thiếu.
 - Áp dụng [audit SEO](../audit-seo-vanilla/SKILL.md) nếu thư mục companion có sẵn, hoặc làm phần bắt buộc theo checklist nhập kho. Preview công khai mặc định không index; không canonical về website tham khảo, không đưa demo vào sitemap production. Chỉ bật index khi bàn giao URL production đã được duyệt; `noindex` không thay thế kiểm soát truy cập.
 - Ghi riêng kết quả đã chạy, chưa chạy, lỗi còn lại và bằng chứng trong `docs/QA_REPORT.md`. Chưa qua gate thì giữ `building` hoặc ghi chưa nhập kho; không tự đánh dấu `ready`.

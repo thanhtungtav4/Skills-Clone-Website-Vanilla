@@ -6,7 +6,7 @@
 | [Google: Block indexing with noindex](https://developers.google.com/search/docs/crawling-indexing/block-indexing) | Công bố demo noindex nhưng vẫn cho bot thấy chỉ thị. Dùng xác thực để bảo vệ preview riêng tư. |
 | [Google: Canonicalization](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls) | Kiểm canonical, redirect và sitemap không phát tín hiệu trái nhau. Canonical không thay noindex. |
 | [coreyhaines31/marketingskills: seo-audit](https://github.com/coreyhaines31/marketingskills/tree/main/skills/seo-audit) | Skill tham khảo bổ sung khi audit site đang chạy và cần phân tích nguyên nhân/ưu tiên. Không phải dependency của quy trình này. |
-| [GoogleChrome/Lighthouse CI](https://github.com/GoogleChrome/lighthouse-ci) | Đo lab lặp lại trên các URL thật; ghi phiên bản, preset, thiết bị và median khi chạy nhiều lần. |
+| [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview/) | Đo lab cục bộ trên các URL cần kiểm; ghi phiên bản, preset, thiết bị và median khi chạy nhiều lần. |
 | [Deque axe-core](https://github.com/dequelabs/axe-core) | Bắt lỗi accessibility tự động; bổ sung kiểm tay bàn phím và focus. |
 | [Google Rich Results Test](https://search.google.com/test/rich-results) | Kiểm tính hợp lệ của structured data đủ điều kiện. Không dùng cho tài liệu/môi trường riêng tư nếu chưa được phép. |
 
